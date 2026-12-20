@@ -33,11 +33,17 @@
   <!-- ============ HERO ============ -->
   <section class="hero">
     <p class="eyebrow reveal">M.S. Artificial Intelligence and Innovation, Carnegie Mellon · Graduate researcher, Safe AI Lab</p>
-    <h1 class="hero-title">
-      <span class="line"><span class="word">I build</span> <em>measured</em></span>
-      <span class="line">ML systems, then</span>
-      <span class="line">prove they <em>work.</em></span>
-    </h1>
+    <div class="hero-top">
+      <h1 class="hero-title">
+        <span class="line"><span class="word">I build</span> <em>measured</em></span>
+        <span class="line">ML systems, then</span>
+        <span class="line">prove they <em>work.</em></span>
+      </h1>
+      <figure class="portrait" aria-label="Portrait of Varun Chandra">
+        <img src="assets/varun.jpg" alt="Varun Chandra, smiling, in a dark jacket" width="900" height="1058" fetchpriority="high">
+        <figcaption>Varun Chandra</figcaption>
+      </figure>
+    </div>
     <div class="hero-grid reveal">
       <p class="hero-lede">
         Reinforcement learning for routing between language models. A 7.6x faster test bench
@@ -165,6 +171,7 @@
           <div class="links">
             <a href="https://github.com/alpha9centauri/deeprl10703" target="_blank" rel="noopener">Repository ↗</a>
             <a href="https://github.com/alpha9centauri/deeprl10703/blob/main/prereg/PROTOCOL.md" target="_blank" rel="noopener">Protocol ↗</a>
+            <a href="assets/deeprl_poster.pdf" target="_blank" rel="noopener">Poster PDF ↗</a>
           </div>
         </div>
         <div class="project-media">
@@ -173,6 +180,16 @@
             <figcaption>MATH test, 4,500 questions. A system beats random routing only above the grey line at its own cost.</figcaption>
           </figure>
         </div>
+      </div>
+
+      <div class="extras">
+        <div class="extras-head">
+          <h4>The poster</h4>
+          <p>Three research questions, one wall. Click to read it full size, or <a href="assets/deeprl_poster.pdf" target="_blank" rel="noopener">open the PDF</a>.</p>
+        </div>
+        <button class="frame poster" data-full="assets/deeprl_poster.jpg" data-cap="Who Should Answer? Poster, 10‑703, Fall 2026" aria-label="Open the poster full size">
+          <img src="assets/deeprl_poster.jpg" alt="Research poster: Who Should Answer? Learning to Allocate Compute Between LLMs. Three columns for RQ1 routing, RQ2 handing off, RQ3 the limits of allocation, with a key conclusion band." loading="lazy">
+        </button>
       </div>
     </article>
 
@@ -221,6 +238,29 @@
             <img src="assets/dlsys_fig6.png" alt="Bar charts of completed frames per second across six execution modes and four workloads on an RTX A5000" loading="lazy">
             <figcaption>Completed frames per second, six modes, four workloads. Median of three repeats.</figcaption>
           </figure>
+        </div>
+      </div>
+
+      <div class="extras">
+        <div class="extras-head">
+          <h4>The 90‑second project video, and its six slides</h4>
+          <p>Requests drawn as Breakout bricks. Click a slide to open it.</p>
+        </div>
+        <div class="extras-grid">
+          <div class="frame video-frame">
+            <video controls preload="metadata" playsinline poster="assets/dlsys_slide1.jpg">
+              <source src="assets/dlsys_video.mp4" type="video/mp4">
+              Your browser does not play MP4. <a href="assets/dlsys_video.mp4">Download the video</a>.
+            </video>
+          </div>
+          <div class="strip" role="list" aria-label="Slides">
+            <button class="thumb" role="listitem" data-full="assets/dlsys_slide1.jpg" data-cap="1 · Title and goal"><img src="assets/dlsys_slide1.jpg" alt="Slide 1: An M* inspired executor for composite inference in Needle" loading="lazy"></button>
+            <button class="thumb" role="listitem" data-full="assets/dlsys_slide2.jpg" data-cap="2 · DIAMOND: nested loops leave batch slots idle"><img src="assets/dlsys_slide2.jpg" alt="Slide 2: DIAMOND, nested loops leave batch slots idle" loading="lazy"></button>
+            <button class="thumb" role="listitem" data-full="assets/dlsys_slide3.jpg" data-cap="3 · M* and our solution: continuous batching"><img src="assets/dlsys_slide3.jpg" alt="Slide 3: M* and our solution, continuous batching" loading="lazy"></button>
+            <button class="thumb" role="listitem" data-full="assets/dlsys_slide4.jpg" data-cap="4 · Our implementation in Needle"><img src="assets/dlsys_slide4.jpg" alt="Slide 4: Our implementation in Needle" loading="lazy"></button>
+            <button class="thumb" role="listitem" data-full="assets/dlsys_slide5.jpg" data-cap="5 · Results: exact runtime, tiny gap to DIAMOND"><img src="assets/dlsys_slide5.jpg" alt="Slide 5: Results, exact runtime, tiny gap to DIAMOND" loading="lazy"></button>
+            <button class="thumb" role="listitem" data-full="assets/dlsys_slide6.jpg" data-cap="6 · Conclusion: correctness shown, speed is next"><img src="assets/dlsys_slide6.jpg" alt="Slide 6: Conclusion, correctness shown, speed is next" loading="lazy"></button>
+          </div>
         </div>
       </div>
     </article>
@@ -403,6 +443,16 @@
   <span>© <span id="year"></span> Varun Chandra</span>
   <span>Set in Fraunces and Inter. No tracking.</span>
 </footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <button class="lb-close" data-lb="close" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" data-lb="prev" aria-label="Previous">‹</button>
+  <figure>
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" data-lb="next" aria-label="Next">›</button>
+</dialog>
 
 <script src="app.js"></script>
 </body>
