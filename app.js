@@ -81,12 +81,9 @@
     const list = thumbs.map((t) => ({ full: t.dataset.full, cap: t.dataset.cap, alt: t.querySelector("img")?.alt }));
     thumbs.forEach((t, i) => t.addEventListener("click", () => open(list, i)));
   });
-  // Poster and any single zoomable figure
-  document.querySelectorAll(".poster").forEach((p) => {
-    p.addEventListener("click", () => open([{ full: p.dataset.full, cap: p.dataset.cap, alt: p.querySelector("img")?.alt }], 0));
-  });
+  // Any single zoomable figure
   document.querySelectorAll(".frame > img").forEach((im) => {
-    if (im.closest(".thumb, .poster")) return;
+    if (im.closest(".thumb")) return;
     im.classList.add("zoomable");
     im.addEventListener("click", () => {
       const fig = im.closest("figure");
