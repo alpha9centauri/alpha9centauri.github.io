@@ -402,6 +402,48 @@
             <a href="https://github.com/alpha9centauri/tts-datacreation/blob/main/REPORT.md" target="_blank" rel="noopener">Report ↗</a>
           </div>
         </li>
+        <li class="card">
+          <div class="card-meta"><span class="tags">RL · GRPO · Verifiable rewards · TRL</span><span class="when">March 2026</span></div>
+          <h4>An RLVR environment for TerminalBench style tasks</h4>
+          <p>A small, fully wired reinforcement learning loop: an environment with deterministic verifiers for exact match, arithmetic and counting tasks, prompts that carry the model's earlier failed attempts, and GRPO training of Qwen2.5 0.5B through TRL with a sparse accuracy reward plus a dense format bonus. A synthetic generator grows six hand written tasks into twenty six.</p>
+          <ul class="mini-stats">
+            <li><b>0.5B</b><span>Qwen2.5 policy</span></li>
+            <li><b>2</b><span>reward functions</span></li>
+            <li><b>26</b><span>training prompts</span></li>
+            <li><b>3</b><span>task types</span></li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/alpha9centauri/rlvr-env-with-terminalbernch" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </li>
+        <li class="card">
+          <div class="card-meta"><span class="tags">VLM · PyTorch · Inference from scratch</span><span class="when">February 2026</span></div>
+          <h4>PaliGemma reimplemented in plain PyTorch</h4>
+          <p>The full inference stack of a vision language model, written module by module: a SigLIP vision transformer, a Gemma style decoder with RMSNorm, rotary embeddings and grouped query attention, the projector that scatters image patches into the token stream, a hand rolled KV cache, and greedy or top p decoding. Loads the official safetensors weights directly, with no transformers model classes in the loop.</p>
+          <ul class="mini-stats">
+            <li><b>2</b><span>towers, built by hand</span></li>
+            <li><b>1</b><span>custom KV cache</span></li>
+            <li><b>0</b><span>HF model classes used</span></li>
+            <li><b>3</b><span>devices: cpu, cuda, mps</span></li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/alpha9centauri/paligemma-pytorch" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </li>
+        <li class="card">
+          <div class="card-meta"><span class="tags">LLMOps · LangGraph · Azure · FastAPI</span><span class="when">February 2026</span></div>
+          <h4>Brand Guardian, a video compliance audit pipeline</h4>
+          <p>Give it a video link and it returns a structured pass or fail report. Azure Video Indexer pulls the transcript and on screen text, a LangGraph workflow retrieves the matching policy clauses from a vector index of compliance PDFs, and a GPT auditor reasons over what was said, what was shown and what the rules say. Served through a single FastAPI endpoint with Application Insights telemetry.</p>
+          <ul class="mini-stats">
+            <li><b>2</b><span>signals: speech + OCR</span></li>
+            <li><b>2</b><span>graph nodes</span></li>
+            <li><b>3</b><span>rule chunks retrieved</span></li>
+            <li><b>1</b><span>JSON report out</span></li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/alpha9centauri/brand-guardian-ai" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </li>
       </ul>
     </div>
   </section>
