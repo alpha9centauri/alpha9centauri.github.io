@@ -26,9 +26,9 @@ li { margin-bottom: .35em; }
 
 /* top bar */
 .top { position: sticky; top: 0; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 10; }
-.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; font-family: var(--sans); font-size: 15px; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 56px; font-family: var(--sans); font-size: 15px; }
 .top .brand { text-decoration: none; font-weight: 700; white-space: nowrap; }
-@media (max-width: 480px) { .top nav { gap: 14px; font-size: 14px; } }
+@media (max-width: 480px) { .top nav { gap: 12px; font-size: 14px; } .top nav a:last-child { display: none; } }
 .top nav { display: flex; gap: 20px; }
 .top nav a { text-decoration: none; color: var(--ink-2); }
 .top nav a:hover { color: var(--ink); }
