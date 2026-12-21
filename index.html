@@ -4,512 +4,276 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Varun Chandra</title>
-  <meta name="description" content="Varun Chandra. ML researcher and engineer at Carnegie Mellon. Reinforcement learning for LLM routing, robot policy evaluation, ML systems, diffusion models, and a production AI diligence platform.">
+  <meta name="description" content="Varun Chandra. ML systems, reinforcement learning, robot policy evaluation, and a production AI platform. M.S. at Carnegie Mellon.">
   <meta property="og:title" content="Varun Chandra">
-  <meta property="og:description" content="Selected work in RL, robot policy evaluation, ML systems, diffusion, and production AI.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161412'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='%23f3eee6' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta property="og:description" content="ML systems, reinforcement learning, robot policy evaluation, and a production AI platform. M.S. at Carnegie Mellon.">
+  <meta property="og:image" content="https://alpha9centauri.github.io/assets/varun.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>V</text></svg>">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="grain" aria-hidden="true"></div>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Varun Chandra</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/alpha9centauri" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</div>
 
-<header class="nav" id="top">
-  <a class="nav-name" href="#top">Varun Chandra</a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a class="nav-cta" href="https://github.com/alpha9centauri" target="_blank" rel="noopener">GitHub ↗</a>
-</header>
+<header class="intro">
+  <div class="wrap">
+    <figure class="portrait reveal">
+      <img src="assets/varun.jpg" alt="Varun Chandra" width="1000" height="951" fetchpriority="high">
+    </figure>
+    <h1 class="reveal">Hi, I am Varun.</h1>
+    <p class="sub reveal">M.S. student at Carnegie Mellon University. Graduate researcher at the Safe AI Lab. Based in Pittsburgh.</p>
+    <p class="lede reveal">I build machine learning systems and measure whether they work. Recently that has meant a faster test bench for robot policies, reinforcement learning for routing between language models, a serving runtime for diffusion models, and a production AI platform for investors. Before CMU I spent two years at Adobe and a year as a machine learning engineer at Isha Foundation.</p>
 
-<main>
-
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <p class="eyebrow reveal">M.S. Artificial Intelligence and Innovation, Carnegie Mellon · Graduate researcher, Safe AI Lab</p>
-    <div class="hero-top">
-      <h1 class="hero-title">
-        <span class="line"><span class="word">I build</span> <em>measured</em></span>
-        <span class="line">ML systems, then</span>
-        <span class="line">prove they <em>work.</em></span>
-      </h1>
-      <figure class="portrait" aria-label="Portrait of Varun Chandra">
-        <img src="assets/varun.jpg" alt="Varun Chandra, smiling, in a pink striped shirt outside the Adobe campus" width="1000" height="951" fetchpriority="high">
-        <figcaption>Varun Chandra</figcaption>
+    <div class="campus reveal">
+      <figure>
+        <img class="zoomable" src="assets/cmu_ghc_west.jpg" alt="The Gates and Hillman Centers at night" width="1600" height="1067" loading="lazy">
+        <figcaption>The Gates and Hillman Centers, home of the School of Computer Science. Photo: <a href="https://commons.wikimedia.org/wiki/File:Carnegie_Mellon_University_Gates_Hillman_Complex_west_side.jpg" target="_blank" rel="noopener">Dllu</a>, CC BY‑SA 4.0.</figcaption>
+      </figure>
+      <figure>
+        <img class="zoomable" src="assets/cmu_ghc_exterior.jpg" alt="The Gates and Hillman Centers on an overcast day" width="1600" height="1205" loading="lazy">
+        <figcaption>Same building by day. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gates_and_Hillman_Centers,_Carnegie_Mellon_University.jpg" target="_blank" rel="noopener">Sdkb</a>, CC BY‑SA 4.0.</figcaption>
       </figure>
     </div>
-    <div class="hero-grid reveal">
-      <p class="hero-lede">
-        Reinforcement learning for routing between language models. A 7.6x faster test bench
-        for 7B robot policies with a collision monitor read from the model's own activations.
-        A graph serving runtime for diffusion world models. And a production diligence platform
-        for investment firms that I built end to end.
-      </p>
-      <ul class="hero-facts">
-        <li><span class="k">Previously</span><span>Adobe · Isha Foundation</span></li>
-        <li><span class="k">Focus</span><span>RL · Interpretability · ML systems · Agents</span></li>
-        <li><span class="k">Based in</span><span>Pittsburgh, PA</span></li>
-      </ul>
-    </div>
-    <a class="scroll-hint reveal" href="#work"><span>Selected work</span><i></i></a>
-  </section>
+  </div>
+</header>
 
-  <!-- ============ TICKER ============ -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>7.6x faster VLA evaluation</span><b>·</b>
-      <span>110x faster collision geometry in C++</span><b>·</b>
-      <span>AUROC 0.92 collision monitor, 0.07 ms per call</span><b>·</b>
-      <span>39 GRPO runs on Modal A100s</span><b>·</b>
-      <span>1.74x throughput from continuous batching</span><b>·</b>
-      <span>245 migrations · 59 edge functions · 795 tests</span><b>·</b>
-      <span>28 to 15 minute diligence memos</span><b>·</b>
-      <span>7.6x faster VLA evaluation</span><b>·</b>
-      <span>110x faster collision geometry in C++</span><b>·</b>
-      <span>AUROC 0.92 collision monitor, 0.07 ms per call</span><b>·</b>
-      <span>39 GRPO runs on Modal A100s</span><b>·</b>
-      <span>1.74x throughput from continuous batching</span><b>·</b>
-      <span>245 migrations · 59 edge functions · 795 tests</span><b>·</b>
-      <span>28 to 15 minute diligence memos</span><b>·</b>
+<section id="work">
+  <div class="wrap">
+    <h2 class="reveal">Work</h2>
+
+    <!-- FastVLA -->
+    <article class="post reveal" id="fastvla">
+      <p class="kicker">Safe AI Lab, CMU · 2026 · Sole author · Open source, MIT</p>
+      <h3>FastVLA‑Eval</h3>
+      <p class="dek">A 7.6x faster evaluation pipeline for vision language action robot policies, plus a collision monitor that reads the model's own activations.</p>
+      <p>Evaluating a 7B robot policy means running the same task sixty times and counting how often the arm hits something. Each run took most of an hour, and the GPU was mostly idle. Profiling showed that 71% of each step was spent in Python collision geometry, not in the model.</p>
+      <p>I rewrote the collision labeler in C++ and built a policy server that keeps one copy of the model on the GPU and serves eight simulators in parallel. Every trial still produces the same verdict as before. Two optimisations that changed results were turned off.</p>
+      <figure>
+        <img class="zoomable" src="assets/fastvla_rollout.gif" alt="A simulated robot arm picks up a bowl and places it on a plate without touching the obstacle" loading="lazy">
+        <figcaption>One trial. The arm finishes the task and comes within 5.84 cm of the obstacle. Shown at 1.6x speed.</figcaption>
+      </figure>
+      <p>I also trained a small linear probe on the model's hidden state. It predicts whether the arm will touch an obstacle in the next action chunk, with AUROC 0.92, about 74 control steps in advance. Used as an automatic stop, it prevented 18 of 29 collisions and caused none.</p>
+      <figure>
+        <img class="zoomable" src="assets/fastvla_monitor_stop.gif" alt="The collision monitor fires and stops the arm before contact" loading="lazy">
+        <figcaption>The monitor fires and the arm stops before contact.</figcaption>
+      </figure>
+      <ul class="results">
+        <li><b>51 to 7 minutes</b> for a 60 trial test</li>
+        <li><b>110x faster</b> collision labeler</li>
+        <li><b>AUROC 0.92</b> for predicting contact in the next chunk</li>
+        <li><b>18 of 29</b> collisions prevented, none caused</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/alpha9centauri/fastvla-eval" target="_blank" rel="noopener">Repository</a>
+        <a href="https://github.com/alpha9centauri/fastvla-eval/blob/main/docs/BENCHMARK.md" target="_blank" rel="noopener">Benchmark</a>
+        <a href="https://github.com/alpha9centauri/fastvla-eval/blob/main/fastvla/monitor/EVAL.md" target="_blank" rel="noopener">Monitor evaluation</a>
+      </div>
+    </article>
+
+    <!-- Deep RL -->
+    <article class="post reveal" id="deeprl">
+      <p class="kicker">10‑703 Deep Reinforcement Learning, CMU · Fall 2026 · With Cady He and Connor Carpenter</p>
+      <h3>Who Should Answer?</h3>
+      <p class="dek">Can a small language model learn when to hand a question to a bigger one?</p>
+      <p>We used two models, Qwen2.5 1.5B and Qwen2.5 7B, on MATH questions. The big model is better but costs more. We wanted to know whether reinforcement learning can learn to route questions between them in a way that pays for itself. We wrote down every experiment before running it, then ran 39 GRPO training runs on A100 GPUs.</p>
+      <figure>
+        <img class="zoomable" src="assets/deeprl_math.png" alt="Accuracy versus mean cost per question on the MATH test set, with learned policies plotted against the same rate random routing line" loading="lazy">
+        <figcaption>MATH test set, 4,500 questions. A system is only useful if it sits above the grey line at its own cost.</figcaption>
+      </figure>
+      <p>A learned router beats random routing at the same cost by 2.35 points. A simple supervised router does just as well. In none of the 36 runs where the small model could hand off mid answer did it learn to do so. The reason is that the handoff decision is four tokens long and receives about 0.4% of the training signal. Giving it more made training unstable.</p>
+      <p>Probes on the small model's hidden state predict its own failures well (AUROC 0.84), but predict whether the big model can rescue it poorly (0.65). The best partner for a small model is the one whose mistakes are least correlated with its own.</p>
+      <ul class="results">
+        <li><b>+2.35 points</b> over random routing at equal cost</li>
+        <li><b>39 GRPO runs</b>, all preregistered</li>
+        <li><b>0.4%</b> of the gradient reaches the handoff decision</li>
+        <li><b>+18.8 points</b> when the 7B model restarts rather than continues the small model's answer</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/alpha9centauri/deeprl10703" target="_blank" rel="noopener">Repository</a>
+        <a href="https://github.com/alpha9centauri/deeprl10703/blob/main/prereg/PROTOCOL.md" target="_blank" rel="noopener">Preregistered protocol</a>
+      </div>
+    </article>
+
+    <!-- DL Systems -->
+    <article class="post reveal" id="dlsys">
+      <p class="kicker">10‑714 Deep Learning Systems, CMU · Fall 2026 · With Ashutosh Panda and Akshita Verma</p>
+      <h3>A graph runtime for serving diffusion world models</h3>
+      <p class="dek">Models as graphs, requests as walks through them, built on a deep learning framework we wrote ourselves.</p>
+      <p>Serving a composite model is harder than one forward pass. Different requests take different paths through the model, repeat some stages, and carry state between steps. We implemented the core ideas of the M* paper in Needle, the framework we built from scratch during the course: model graphs, per request walks, a request lifecycle, and a scheduler that batches compatible work together.</p>
+      <figure>
+        <img class="zoomable" src="assets/dlsys_fig1.png" alt="Diagram: one model graph serving two request walks through shared, iterative and alternate components, and the runtime pipeline from graph cursors to scheduler to engine execution" loading="lazy">
+        <figcaption>One graph, many walks. The runtime batches ready work across requests.</figcaption>
+      </figure>
+      <p>The test workload is DIAMOND, a diffusion world model that plays Atari Breakout. It has a denoising loop inside a frame rollout loop, and requests arrive while others are still running. I owned the model and component interfaces and co‑owned the engine and scheduler. We also wrote the missing operators, including convolution, attention and group norm, and checked each against reference values and gradients.</p>
+      <figure>
+        <img class="zoomable" src="assets/dlsys_fig6.png" alt="Bar charts of completed frames per second across six execution modes and four workloads on an RTX A5000" loading="lazy">
+        <figcaption>Frames per second across six execution modes and four workloads on an RTX A5000. Median of three runs.</figcaption>
+      </figure>
+      <ul class="results">
+        <li><b>1.37x to 1.74x</b> throughput with continuous batching</li>
+        <li><b>12 configurations</b> benchmarked, three repeats each</li>
+        <li><b>Zero numerical drift</b> between batched and isolated runs</li>
+      </ul>
+      <p>Here is our 90 second project video, and the six slides from it.</p>
+      <figure>
+        <video controls preload="metadata" playsinline poster="assets/dlsys_slide1.jpg">
+          <source src="assets/dlsys_video.mp4" type="video/mp4">
+        </video>
+        <ul class="strip" aria-label="Project slides">
+          <li><button class="thumb" data-full="assets/dlsys_slide1.jpg" data-cap="1 · Title and goal"><img src="assets/dlsys_slide1.jpg" alt="Slide 1: An M* inspired executor for composite inference in Needle" loading="lazy"></button></li>
+          <li><button class="thumb" data-full="assets/dlsys_slide2.jpg" data-cap="2 · DIAMOND: nested loops leave batch slots idle"><img src="assets/dlsys_slide2.jpg" alt="Slide 2: DIAMOND, nested loops leave batch slots idle" loading="lazy"></button></li>
+          <li><button class="thumb" data-full="assets/dlsys_slide3.jpg" data-cap="3 · M* and our solution: continuous batching"><img src="assets/dlsys_slide3.jpg" alt="Slide 3: M* and our solution, continuous batching" loading="lazy"></button></li>
+          <li><button class="thumb" data-full="assets/dlsys_slide4.jpg" data-cap="4 · Our implementation in Needle"><img src="assets/dlsys_slide4.jpg" alt="Slide 4: Our implementation in Needle" loading="lazy"></button></li>
+          <li><button class="thumb" data-full="assets/dlsys_slide5.jpg" data-cap="5 · Results: exact runtime, tiny gap to DIAMOND"><img src="assets/dlsys_slide5.jpg" alt="Slide 5: Results, exact runtime, tiny gap to DIAMOND" loading="lazy"></button></li>
+          <li><button class="thumb" data-full="assets/dlsys_slide6.jpg" data-cap="6 · Conclusion: correctness shown, speed is next"><img src="assets/dlsys_slide6.jpg" alt="Slide 6: Conclusion, correctness shown, speed is next" loading="lazy"></button></li>
+        </ul>
+        <figcaption>Click a slide to enlarge it.</figcaption>
+      </figure>
+      <div class="links">
+        <a href="https://github.com/Artifex2002/needle" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </article>
+
+    <!-- Gen AI -->
+    <article class="post reveal" id="genai">
+      <p class="kicker">10‑423 Generative AI, CMU · Fall 2026 · With Cady He and Nandini</p>
+      <h3>When diffusion models copy their training data</h3>
+      <p class="dek">Measuring memorization in class conditional DDPMs trained on a small dermatology dataset.</p>
+      <p>Diffusion models trained on small medical datasets are attractive for data augmentation and risky for privacy. We trained class conditional DDPMs on DermaMNIST‑C and asked a simple question: when does a generated image stop being new and become a copy of a training image?</p>
+      <p>We call a sample memorized when its nearest training image is less than a third as far away as the second nearest. We tracked that ratio across checkpoints and classes, both in pixel space and after removing each image's average colour.</p>
+      <figure>
+        <img class="zoomable" src="assets/genai_drift.png" alt="Grid of generated skin lesion images from the same starting noise across checkpoints, drifting toward the nearest training image in the bottom row" loading="lazy">
+        <figcaption>The same starting noise across checkpoints. The bottom row is the nearest training image.</figcaption>
+      </figure>
+      <p>Copying starts late and then speeds up. At epoch 750 no samples were copies. At epoch 2,000 it was 10%. At epoch 4,000 it was 45%, and 237 of the 2,000 training images had been reproduced. The colour invariant metric catches copies that the pixel metric misses. One schedule only looked cleaner because its copies came out with shifted colours.</p>
+      <figure>
+        <img class="zoomable" src="assets/genai_curves.png" alt="Memorization ratio versus training epoch for four model and schedule variants, in pixel space and colour invariant space" loading="lazy">
+        <figcaption>Memorization ratio over training. The right panel removes each image's average colour.</figcaption>
+      </figure>
+      <ul class="results">
+        <li><b>45%</b> of samples are training copies by epoch 4,000</li>
+        <li><b>237 of 2,000</b> training images reproduced</li>
+        <li><b>3 noise schedules</b> compared</li>
+        <li><b>17 hours</b> of training on a laptop, no cloud GPU</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/syh379/genai-final-project" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </article>
+
+    <!-- Quiet Intelligence -->
+    <article class="post reveal" id="qi">
+      <p class="kicker">Quiet Intelligence · Founding engineer · June 2026 to present</p>
+      <h3>Quiet Intelligence</h3>
+      <p class="dek">An AI platform for early stage investment firms: diligence, memos and portfolio tracking, built end to end.</p>
+      <p>A company comes in as a pile of documents and ends up as a portfolio holding with reports and alerts. In between: intake, extraction, scoring, the investment memo, founder updates, and an assistant that can answer questions about all of it.</p>
+      <p>I built the platform. The app is React and TypeScript on Supabase, with 245 database migrations, row level security and 59 edge functions. The AI service is Python and FastAPI with a worker tier, running on Fly.io.</p>
+      <p>Some of the work I am happiest with:</p>
+      <ul>
+        <li>Search recall on a 30 question benchmark went from 0 to 15 in the top ten. The keyword part of retrieval was silently matching nothing. I rebuilt hybrid search with pgvector, Postgres full text search, rank fusion and an LLM reranker.</li>
+        <li>A diligence memo run went from 28 minutes to 15 after I moved the 15 step workflow onto a durable Postgres job queue with atomic claims, heartbeats and recovery from dead workers.</li>
+        <li>Scoring calls to the LLM dropped 67% after I measured a voting mechanism across 43 production runs and showed it never triggered the case it was built for.</li>
+        <li>A 96 case evaluation harness scores retrieval and answer quality separately against production data.</li>
+      </ul>
+      <ul class="results">
+        <li><b>0 to 15 of 30</b> benchmark questions recalled in the top ten</li>
+        <li><b>28 to 15 minutes</b> per diligence memo</li>
+        <li><b>98.9%</b> job success rate at about 70 jobs a day</li>
+        <li><b>795 unit tests</b>, 96 evaluation cases, 14 tenancy checks</li>
+      </ul>
+      <div class="links">
+        <a href="https://quietintelligence.ai" target="_blank" rel="noopener">Company site</a>
+      </div>
+    </article>
+
+    <h2 class="section-title reveal" id="more">Smaller projects</h2>
+    <ul class="small-list">
+      <li class="reveal">
+        <h3>An emotion tagged TTS dataset for Indian English and Hindi</h3>
+        <p>About 60 minutes of clean single speaker speech from 70 public videos, split evenly between the two languages and labelled with 12 emotion and style tags. Transcribed with Sarvam's speech to text model, checked by ear, and published on Hugging Face with a full report.</p>
+        <div class="links">
+          <a href="https://huggingface.co/datasets/alpha9centauri/tts-datacreation" target="_blank" rel="noopener">Dataset</a>
+          <a href="https://github.com/alpha9centauri/tts-datacreation" target="_blank" rel="noopener">Pipeline</a>
+          <a href="https://github.com/alpha9centauri/tts-datacreation/blob/main/REPORT.md" target="_blank" rel="noopener">Report</a>
+        </div>
+      </li>
+      <li class="reveal">
+        <h3>An RLVR environment for TerminalBench style tasks</h3>
+        <p>A small end to end reinforcement learning setup: an environment with deterministic checkers for exact match, arithmetic and counting tasks, prompts that include the model's earlier failed attempts, and GRPO training of Qwen2.5 0.5B with an accuracy reward and a format bonus.</p>
+        <div class="links"><a href="https://github.com/alpha9centauri/rlvr-env-with-terminalbernch" target="_blank" rel="noopener">Repository</a></div>
+      </li>
+      <li class="reveal">
+        <h3>PaliGemma reimplemented in plain PyTorch</h3>
+        <p>The inference stack of a vision language model written from scratch: a SigLIP vision encoder, a Gemma style decoder with rotary embeddings and grouped query attention, the projector that merges image patches into the token stream, a KV cache, and greedy or top p decoding. Loads the official weights directly.</p>
+        <div class="links"><a href="https://github.com/alpha9centauri/paligemma-pytorch" target="_blank" rel="noopener">Repository</a></div>
+      </li>
+      <li class="reveal">
+        <h3>Brand Guardian, a video compliance checker</h3>
+        <p>Give it a video link and it returns a pass or fail report. Azure Video Indexer extracts the transcript and on screen text, a LangGraph workflow retrieves the relevant policy clauses from a vector index, and a GPT model checks the content against them. Served through a FastAPI endpoint with telemetry.</p>
+        <div class="links"><a href="https://github.com/alpha9centauri/brand-guardian-ai" target="_blank" rel="noopener">Repository</a></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="reveal">About</h2>
+    <div class="reveal">
+      <p>I spent two years at Adobe as a Member of Technical Staff on Experience Manager Assets, then a year as a machine learning engineer at Isha Foundation, before coming to Carnegie Mellon for the M.S. in Artificial Intelligence and Innovation.</p>
+      <p>My research interests are robot foundation model safety and evaluation, interpretability, AI agents and causal discovery. Earlier I worked on machine learning for wearable sensors. In all of it I care most about measurement: finding the number that settles a question, building the harness that produces it reliably, and being willing to report that the clever idea did not work.</p>
+      <figure>
+        <img class="zoomable" src="assets/cmu_ghc_interior.jpg" alt="A staircase inside the Gates and Hillman Centers" width="1000" height="1498" loading="lazy" style="max-width:420px">
+        <figcaption>Inside the Gates and Hillman Centers. Photo: <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Gates_Hillman_Center.jpg" target="_blank" rel="noopener">Dllu</a>, CC BY‑SA 4.0.</figcaption>
+      </figure>
+      <ul class="timeline">
+        <li><span class="when">2026 to now</span><span>Safe AI Lab, CMU. Graduate researcher, VLA safety and evaluation, with Prof. Ding Zhou.</span></li>
+        <li><span class="when">2026 to now</span><span>Quiet Intelligence. Founding engineer.</span></li>
+        <li><span class="when">2025 to 2027</span><span>Carnegie Mellon University. M.S. Artificial Intelligence and Innovation.</span></li>
+        <li><span class="when">2023 to 2024</span><span>Isha Foundation. Machine learning engineer.</span></li>
+        <li><span class="when">2021 to 2023</span><span>Adobe. Member of Technical Staff 2, Experience Manager Assets.</span></li>
+        <li><span class="when">2020</span><span>Adobe ML Research. Research intern, causal AI.</span></li>
+        <li><span class="when">2017 to 2021</span><span>Delhi Technological University. B.Tech Software Engineering. Research assistant at the Samsung Innovation Lab.</span></li>
+      </ul>
+      <h3 style="font-size:21px;margin:28px 0 12px">Publications</h3>
+      <ul class="pubs">
+        <li>V. Chandra, D. Sethia. Machine Learning‑Based Stress Classification System Using Wearable Sensors. IAES International Journal of Artificial Intelligence, 2024.</li>
+        <li>V. Chandra, A. Priyarup, D. Sethia. Comparative Study of Empatica E4 Physiological Signals for Stress Classification. Springer CCIS, Vol. 1441, 2021.</li>
+      </ul>
     </div>
   </div>
+</section>
 
-  <!-- ============ WORK ============ -->
-  <section class="work" id="work">
-    <div class="section-head reveal">
-      <h2>Selected work</h2>
-      <p>Five projects, 2026. Each one has a number I can defend.</p>
-    </div>
-
-    <!-- 01 FastVLA -->
-    <article class="project reveal" id="fastvla">
-      <div class="project-meta">
-        <span class="num">01</span>
-        <span class="tags">Robot learning · Profiling · C++ · Interpretability · Safety</span>
-        <span class="when">Safe AI Lab, CMU · 2026 · Sole author · MIT</span>
-      </div>
-      <div class="project-body">
-        <div class="project-text">
-          <h3>FastVLA‑Eval</h3>
-          <p class="dek">7.6x faster evaluation of vision‑language‑action robot policies, with a collision monitor built from the model's own activations.</p>
-          <p>
-            Testing a 7B robot policy meant running the task sixty times and counting crashes. It took
-            most of an hour and the GPU sat idle. Nsight Systems showed 71% of every step was Python
-            collision geometry, not the model. I rewrote the GJK distance code in C++17 with pybind11,
-            then built a ZeroMQ policy server that holds one copy of the model and serves eight MuJoCo
-            simulators at once. Every trial still gets the same verdict, checked trial by trial, and two
-            faster tricks were switched off because they changed answers.
-          </p>
-          <p>
-            Then the model itself. A linear probe on the hidden state at the action tokens reads how close
-            the arm is to an obstacle. Wired into the server it predicts contact within the next action
-            chunk at AUROC 0.92, a median 74 control steps early, for 0.07 ms per call. As an automatic
-            stop it prevented 18 of 29 collisions and created none.
-          </p>
-          <ul class="stats">
-            <li><b>51 → 7</b><span>minutes per 60‑trial test</span></li>
-            <li><b>110x</b><span>faster GJK collision labeler</span></li>
-            <li><b>0.92</b><span>AUROC, next‑chunk contact</span></li>
-            <li><b>18 / 29</b><span>collisions prevented, 0 created</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/alpha9centauri/fastvla-eval" target="_blank" rel="noopener">Repository ↗</a>
-            <a href="https://github.com/alpha9centauri/fastvla-eval/blob/main/docs/BENCHMARK.md" target="_blank" rel="noopener">Benchmark ↗</a>
-            <a href="https://github.com/alpha9centauri/fastvla-eval/blob/main/fastvla/monitor/EVAL.md" target="_blank" rel="noopener">Monitor eval ↗</a>
-          </div>
-        </div>
-        <div class="project-media">
-          <figure class="frame tilt">
-            <img src="assets/fastvla_rollout.gif" alt="A simulated robot arm picks up a bowl and places it on a plate without touching the obstacle" loading="lazy">
-            <figcaption>One trial. The arm completes the task; closest approach 5.84 cm. Shown at 1.6x.</figcaption>
-          </figure>
-          <figure class="frame small tilt">
-            <img src="assets/fastvla_monitor_stop.gif" alt="The collision monitor fires and stops the arm before contact" loading="lazy">
-            <figcaption>The monitor fires and the stop lands before contact.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </article>
-
-    <!-- 02 Deep RL -->
-    <article class="project reveal alt" id="deeprl">
-      <div class="project-meta">
-        <span class="num">02</span>
-        <span class="tags">Reinforcement learning · LLMs · GRPO · Compute allocation</span>
-        <span class="when">10‑703 Deep RL, CMU · Fall 2026 · with Cady He and Connor Carpenter</span>
-      </div>
-      <div class="project-body">
-        <div class="project-text">
-          <h3>Who Should Answer?</h3>
-          <p class="dek">Learning to allocate compute between a small and a large language model.</p>
-          <p>
-            Qwen2.5‑1.5B and Qwen2.5‑7B answer MATH questions. When should a question go to the big
-            model, and can reinforcement learning learn that decision at a cost that pays off? We
-            preregistered every experiment before the data existed, then ran 39 GRPO runs on Modal A100s.
-          </p>
-          <p>
-            The honest answer is layered. A learned router beats equal‑cost random routing by 2.35 points
-            on 4,500 held‑out questions, but a supervised router matches it at equal cost. In none of the
-            36 GRPO runs that allow delegation did the small model learn to hand off: the four‑token handoff
-            decision gets about 0.4% of the token‑level policy gradient, and giving it its share made training
-            unstable. Hidden‑state probes predict the small model's own failure well (AUROC 0.84) but whether
-            the large model can rescue it poorly (0.65). The partner that helps most is the one whose
-            failures correlate least with the small model's.
-          </p>
-          <ul class="stats">
-            <li><b>+2.35 pp</b><span>over equal‑cost random routing</span></li>
-            <li><b>39</b><span>GRPO runs, all preregistered</span></li>
-            <li><b>0.4%</b><span>of the gradient reaches the handoff decision</span></li>
-            <li><b>+18.8</b><span>points: 7B restarting vs continuing the prefix</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/alpha9centauri/deeprl10703" target="_blank" rel="noopener">Repository ↗</a>
-            <a href="https://github.com/alpha9centauri/deeprl10703/blob/main/prereg/PROTOCOL.md" target="_blank" rel="noopener">Protocol ↗</a>
-          </div>
-        </div>
-        <div class="project-media">
-          <figure class="frame tilt">
-            <img src="assets/deeprl_math.png" alt="Accuracy versus mean cost per question on the MATH test set, with learned policies plotted against the same rate random routing line" loading="lazy">
-            <figcaption>MATH test, 4,500 questions. A system beats random routing only above the grey line at its own cost.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-    </article>
-
-    <!-- 03 DL Systems -->
-    <article class="project reveal" id="dlsys">
-      <div class="project-meta">
-        <span class="num">03</span>
-        <span class="tags">ML systems · Serving · CUDA · Scheduling · Profiling</span>
-        <span class="when">10‑714 Deep Learning Systems, CMU · Fall 2026 · with Ashutosh Panda and Akshita Verma</span>
-      </div>
-      <div class="project-body">
-        <div class="project-text">
-          <h3>An M*‑inspired graph runtime for DIAMOND</h3>
-          <p class="dek">Models as graphs, requests as Walks, built on our own deep learning framework.</p>
-          <p>
-            Serving a composite model is more than one forward pass. Requests take different paths, repeat
-            refinement stages and carry history. We implemented M*'s core abstractions in Needle, the
-            framework we wrote from scratch in the course: model graphs, per‑request Walks and execution
-            cursors, component interfaces, a lifecycle of admit, prepare, forward and commit, and a
-            compatibility‑aware scheduler with continuous batching.
-          </p>
-          <p>
-            The showcase workload is DIAMOND's diffusion world model for Atari Breakout: a denoising loop
-            nested inside a frame rollout loop, with requests that differ in both limits and arrive while
-            others run. I owned the model and component interfaces, co‑owned the engine and the batching
-            scheduler, and we built the missing operators (convolution, attention, adaptive group norm,
-            upsampling) with value and gradient checks. A twelve‑configuration RTX A5000 campaign passes
-            correctness, reference, memory and profiling gates.
-          </p>
-          <ul class="stats">
-            <li><b>1.37 to 1.74x</b><span>serial throughput with continuous batching</span></li>
-            <li><b>12</b><span>A5000 configurations, 3 repeats each</span></li>
-            <li><b>6</b><span>Nsight captures; compaction and alloc dominate</span></li>
-            <li><b>0</b><span>numerical drift vs isolated runs</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/Artifex2002/needle" target="_blank" rel="noopener">Repository ↗</a>
-          </div>
-        </div>
-        <div class="project-media">
-          <figure class="frame tilt">
-            <img src="assets/dlsys_fig1.png" alt="Diagram: one model graph serving two request Walks through shared, iterative and alternate components, and the runtime pipeline from graph cursors to scheduler to engine execution" loading="lazy">
-            <figcaption>One graph, many Walks. The runtime turns ready invocations into batched component execution.</figcaption>
-          </figure>
-          <figure class="frame small tilt">
-            <img src="assets/dlsys_fig6.png" alt="Bar charts of completed frames per second across six execution modes and four workloads on an RTX A5000" loading="lazy">
-            <figcaption>Completed frames per second, six modes, four workloads. Median of three repeats.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div class="extras">
-        <div class="extras-head">
-          <h4>The 90‑second project video, and its six slides</h4>
-          <p>Requests drawn as Breakout bricks. Click a slide to open it.</p>
-        </div>
-        <div class="extras-grid">
-          <div class="frame video-frame">
-            <video controls preload="metadata" playsinline poster="assets/dlsys_slide1.jpg">
-              <source src="assets/dlsys_video.mp4" type="video/mp4">
-              Your browser does not play MP4. <a href="assets/dlsys_video.mp4">Download the video</a>.
-            </video>
-          </div>
-          <div class="strip" role="list" aria-label="Slides">
-            <button class="thumb" role="listitem" data-full="assets/dlsys_slide1.jpg" data-cap="1 · Title and goal"><img src="assets/dlsys_slide1.jpg" alt="Slide 1: An M* inspired executor for composite inference in Needle" loading="lazy"></button>
-            <button class="thumb" role="listitem" data-full="assets/dlsys_slide2.jpg" data-cap="2 · DIAMOND: nested loops leave batch slots idle"><img src="assets/dlsys_slide2.jpg" alt="Slide 2: DIAMOND, nested loops leave batch slots idle" loading="lazy"></button>
-            <button class="thumb" role="listitem" data-full="assets/dlsys_slide3.jpg" data-cap="3 · M* and our solution: continuous batching"><img src="assets/dlsys_slide3.jpg" alt="Slide 3: M* and our solution, continuous batching" loading="lazy"></button>
-            <button class="thumb" role="listitem" data-full="assets/dlsys_slide4.jpg" data-cap="4 · Our implementation in Needle"><img src="assets/dlsys_slide4.jpg" alt="Slide 4: Our implementation in Needle" loading="lazy"></button>
-            <button class="thumb" role="listitem" data-full="assets/dlsys_slide5.jpg" data-cap="5 · Results: exact runtime, tiny gap to DIAMOND"><img src="assets/dlsys_slide5.jpg" alt="Slide 5: Results, exact runtime, tiny gap to DIAMOND" loading="lazy"></button>
-            <button class="thumb" role="listitem" data-full="assets/dlsys_slide6.jpg" data-cap="6 · Conclusion: correctness shown, speed is next"><img src="assets/dlsys_slide6.jpg" alt="Slide 6: Conclusion, correctness shown, speed is next" loading="lazy"></button>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 04 Gen AI -->
-    <article class="project reveal alt" id="genai">
-      <div class="project-meta">
-        <span class="num">04</span>
-        <span class="tags">Diffusion models · Memorization · Medical imaging</span>
-        <span class="when">10‑423 Generative AI, CMU · Fall 2026 · with Cady He and Nandini</span>
-      </div>
-      <div class="project-body">
-        <div class="project-text">
-          <h3>When diffusion models copy</h3>
-          <p class="dek">Measuring memorization in class‑conditional DDPMs on a corrected dermatology dataset.</p>
-          <p>
-            Diffusion models trained on small medical datasets are tempting as data augmentation and risky
-            for privacy. We trained class‑conditional DDPMs on DermaMNIST‑C and asked a plain question:
-            at what point does a sample stop being new and become a training image? A sample counts as
-            memorized when its nearest training image is less than a third of the distance of the second
-            nearest. We tracked that ratio across checkpoints, per class, in pixel space and after removing
-            each image's mean colour.
-          </p>
-          <p>
-            Copying starts quietly and then accelerates: 0% of samples at epoch 750, 10% at 2,000, 45% at
-            4,000, by which point 237 of the 2,000 training images had been reproduced. The colour‑invariant
-            metric exposes copies the pixel metric misses: a cosine schedule looks cleaner only because its
-            copies come out colour‑shifted. Skipping an intermediate noise band delays memorization the most.
-          </p>
-          <ul class="stats">
-            <li><b>45%</b><span>of samples are training copies by epoch 4,000</span></li>
-            <li><b>237 / 2,000</b><span>training images reproduced</span></li>
-            <li><b>3</b><span>noise schedules compared on a 70‑image control</span></li>
-            <li><b>17 h</b><span>of training on an M4 Pro, no cloud GPU</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/syh379/genai-final-project" target="_blank" rel="noopener">Repository ↗</a>
-          </div>
-        </div>
-        <div class="project-media">
-          <figure class="frame tilt">
-            <img src="assets/genai_drift.png" alt="Grid of generated skin lesion images from the same starting noise across checkpoints, drifting toward the nearest training image in the bottom row" loading="lazy">
-            <figcaption>Same starting noise, successive checkpoints. The bottom row is the nearest training image.</figcaption>
-          </figure>
-          <figure class="frame small tilt">
-            <img src="assets/genai_curves.png" alt="Memorization ratio versus training epoch for four model and schedule variants, in pixel space and colour invariant space" loading="lazy">
-            <figcaption>Memorization ratio over training. Right panel removes each image's mean colour.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </article>
-
-    <!-- 05 Quiet Intelligence -->
-    <article class="project reveal" id="qi">
-      <div class="project-meta">
-        <span class="num">05</span>
-        <span class="tags">Production · Agents · Retrieval · Postgres · FastAPI · React</span>
-        <span class="when">Quiet Intelligence · Founding engineer · June 2026 to present</span>
-      </div>
-      <div class="project-body">
-        <div class="project-text">
-          <h3>Quiet Intelligence</h3>
-          <p class="dek">An AI‑native diligence and portfolio platform for early‑stage investment firms, built end to end.</p>
-          <p>
-            A company enters as a pile of documents and leaves as a portfolio holding under watch: intake,
-            extraction, scoring, the investment memo, founder reporting, and an assistant that can read all
-            of it. I built the platform: a React and TypeScript app on Supabase with 245 migrations, row‑level
-            security and 59 edge functions, plus a Python FastAPI AI service and worker tier on Fly.io.
-          </p>
-          <p>
-            The parts I am proudest of are the ones with a before and after. Keyword recall on a 30‑question
-            benchmark went from 0 to 15 in the top ten after I found the sparse retrieval arm silently matched
-            nothing, then rebuilt hybrid search with pgvector, Postgres full text, reciprocal rank fusion and
-            LLM reranking. A diligence memo run went from 28 to 15 minutes once the 15‑function workflow moved
-            onto a durable Postgres job queue with atomic claims, heartbeats and dead‑worker recovery. Scoring
-            LLM calls dropped 67% after I measured a voting mechanism across 43 production runs and showed it
-            never produced the condition it existed to resolve. A 96‑case evaluation harness scores retrieval
-            and answer quality separately against production data.
-          </p>
-          <ul class="stats">
-            <li><b>0 → 15 / 30</b><span>benchmark recall in the top ten</span></li>
-            <li><b>28 → 15 min</b><span>per end‑to‑end diligence memo</span></li>
-            <li><b>98.9%</b><span>job success at ~70 jobs a day</span></li>
-            <li><b>795</b><span>unit tests, 96 eval cases, 14 tenancy assertions</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://quietintelligence.ai" target="_blank" rel="noopener">Company ↗</a>
-          </div>
-        </div>
-        <div class="project-media">
-          <div class="frame tilt qi-mock" role="img" aria-label="Stylised view of the Quiet Intelligence product: a pipeline board and the Ask QI assistant with cited answers">
-            <div class="qi-top">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="qi-title">Ask QI · Workspace</span>
-            </div>
-            <div class="qi-cols">
-              <div class="qi-col">
-                <div class="qi-h">Intake</div>
-                <div class="qi-card"><i></i><i class="w60"></i></div>
-                <div class="qi-card"><i></i><i class="w40"></i></div>
-              </div>
-              <div class="qi-col">
-                <div class="qi-h">Deep dive</div>
-                <div class="qi-card hot"><i></i><i class="w70"></i><em>scoring · 3 of 5 blocks</em></div>
-                <div class="qi-card"><i></i><i class="w50"></i></div>
-              </div>
-              <div class="qi-col">
-                <div class="qi-h">IC memo</div>
-                <div class="qi-card"><i></i><i class="w60"></i></div>
-              </div>
-              <div class="qi-col">
-                <div class="qi-h">Portfolio</div>
-                <div class="qi-card lock"><i></i><i class="w50"></i><em>locked · Day One package</em></div>
-              </div>
-            </div>
-            <div class="qi-chat">
-              <div class="qi-q">What did FY25 revenue look like, and does the application agree?</div>
-              <div class="qi-a">
-                Form 1120 reports <b>$110k</b> revenue for FY2025 <sup>1</sup>. The Dealum application lists <b>$0</b> <sup>2</sup>.
-                The two disagree; flagged as a contradiction.
-                <span class="cite">1 · FY25_1120.pdf p.1</span><span class="cite">2 · Application.md</span><span class="chip">claim check ✓</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Smaller things -->
-    <div class="also reveal" id="also">
-      <div class="also-head">
-        <h3>Also on the shelf</h3>
-        <p>Smaller pieces, still shipped and public.</p>
-      </div>
-      <ul class="also-grid">
-        <li class="card">
-          <div class="card-meta"><span class="tags">Dataset · Speech · Hindi + Indian English</span><span class="when">June 2026</span></div>
-          <h4>An emotion tagged TTS dataset for Indian English and Hindi</h4>
-          <p>Sixty minutes of clean, single speaker, 16 kHz speech cut from seventy public videos, split evenly between the two languages and spread over twelve affect and register categories. Transcribed with Sarvam's saaras v3, every clip checked by ear, published on Hugging Face with a full curation report.</p>
-          <ul class="mini-stats">
-            <li><b>60.4</b><span>minutes</span></li>
-            <li><b>143</b><span>clips</span></li>
-            <li><b>2</b><span>languages</span></li>
-            <li><b>12</b><span>style tags</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://huggingface.co/datasets/alpha9centauri/tts-datacreation" target="_blank" rel="noopener">Dataset ↗</a>
-            <a href="https://github.com/alpha9centauri/tts-datacreation" target="_blank" rel="noopener">Pipeline ↗</a>
-            <a href="https://github.com/alpha9centauri/tts-datacreation/blob/main/REPORT.md" target="_blank" rel="noopener">Report ↗</a>
-          </div>
-        </li>
-        <li class="card">
-          <div class="card-meta"><span class="tags">RL · GRPO · Verifiable rewards · TRL</span><span class="when">March 2026</span></div>
-          <h4>An RLVR environment for TerminalBench style tasks</h4>
-          <p>A small, fully wired reinforcement learning loop: an environment with deterministic verifiers for exact match, arithmetic and counting tasks, prompts that carry the model's earlier failed attempts, and GRPO training of Qwen2.5 0.5B through TRL with a sparse accuracy reward plus a dense format bonus. A synthetic generator grows six hand written tasks into twenty six.</p>
-          <ul class="mini-stats">
-            <li><b>0.5B</b><span>Qwen2.5 policy</span></li>
-            <li><b>2</b><span>reward functions</span></li>
-            <li><b>26</b><span>training prompts</span></li>
-            <li><b>3</b><span>task types</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/alpha9centauri/rlvr-env-with-terminalbernch" target="_blank" rel="noopener">Repository ↗</a>
-          </div>
-        </li>
-        <li class="card">
-          <div class="card-meta"><span class="tags">VLM · PyTorch · Inference from scratch</span><span class="when">February 2026</span></div>
-          <h4>PaliGemma reimplemented in plain PyTorch</h4>
-          <p>The full inference stack of a vision language model, written module by module: a SigLIP vision transformer, a Gemma style decoder with RMSNorm, rotary embeddings and grouped query attention, the projector that scatters image patches into the token stream, a hand rolled KV cache, and greedy or top p decoding. Loads the official safetensors weights directly, with no transformers model classes in the loop.</p>
-          <ul class="mini-stats">
-            <li><b>2</b><span>towers, built by hand</span></li>
-            <li><b>1</b><span>custom KV cache</span></li>
-            <li><b>0</b><span>HF model classes used</span></li>
-            <li><b>3</b><span>devices: cpu, cuda, mps</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/alpha9centauri/paligemma-pytorch" target="_blank" rel="noopener">Repository ↗</a>
-          </div>
-        </li>
-        <li class="card">
-          <div class="card-meta"><span class="tags">LLMOps · LangGraph · Azure · FastAPI</span><span class="when">February 2026</span></div>
-          <h4>Brand Guardian, a video compliance audit pipeline</h4>
-          <p>Give it a video link and it returns a structured pass or fail report. Azure Video Indexer pulls the transcript and on screen text, a LangGraph workflow retrieves the matching policy clauses from a vector index of compliance PDFs, and a GPT auditor reasons over what was said, what was shown and what the rules say. Served through a single FastAPI endpoint with Application Insights telemetry.</p>
-          <ul class="mini-stats">
-            <li><b>2</b><span>signals: speech + OCR</span></li>
-            <li><b>2</b><span>graph nodes</span></li>
-            <li><b>3</b><span>rule chunks retrieved</span></li>
-            <li><b>1</b><span>JSON report out</span></li>
-          </ul>
-          <div class="links">
-            <a href="https://github.com/alpha9centauri/brand-guardian-ai" target="_blank" rel="noopener">Repository ↗</a>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section class="about" id="about">
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <h2>About</h2>
-        <p>
-          I spent two years at Adobe as a Member of Technical Staff on Experience Manager Assets, then a
-          year as a machine learning engineer at Isha Foundation, before coming to Carnegie Mellon for the
-          M.S. in Artificial Intelligence and Innovation. My research runs through robot foundation model
-          safety and evaluation, mechanistic interpretability, AI agents and causal discovery, and before
-          that physiological machine learning on wearable sensors.
-        </p>
-        <p>
-          The through line is measurement. I like finding the number that decides a question, building the
-          harness that produces it reliably, and being willing to publish a result that says the clever
-          thing did not work.
-        </p>
-      </div>
-      <dl class="timeline reveal">
-        <div><dt>2026 →</dt><dd><b>Safe AI Lab, CMU</b> Graduate researcher, VLA safety and evaluation, with Prof. Ding Zhou</dd></div>
-        <div><dt>2026 →</dt><dd><b>Quiet Intelligence</b> Founding engineer</dd></div>
-        <div><dt>2025 – 27</dt><dd><b>Carnegie Mellon University</b> M.S. Artificial Intelligence and Innovation</dd></div>
-        <div><dt>2023 – 24</dt><dd><b>Isha Foundation</b> Machine learning engineer</dd></div>
-        <div><dt>2021 – 23</dt><dd><b>Adobe</b> Member of Technical Staff 2, Experience Manager Assets</dd></div>
-        <div><dt>2020</dt><dd><b>Adobe ML Research</b> Research intern, causal AI</dd></div>
-        <div><dt>2017 – 21</dt><dd><b>Delhi Technological University</b> B.Tech Software Engineering · Samsung Innovation Lab research assistant</dd></div>
-      </dl>
-    </div>
-    <div class="pubs reveal">
-      <h4>Publications</h4>
-      <ol>
-        <li>V. Chandra, D. Sethia. <em>Machine Learning‑Based Stress Classification System Using Wearable Sensors.</em> IAES International Journal of Artificial Intelligence, 2024.</li>
-        <li>V. Chandra, A. Priyarup, D. Sethia. <em>Comparative Study of Empatica E4 Physiological Signals for Stress Classification.</em> Springer CCIS, Vol. 1441, 2021.</li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="contact" id="contact">
-    <h2 class="reveal">Say hello.</h2>
-    <div class="contact-links reveal">
+<footer id="contact">
+  <div class="wrap reveal">
+    <h2 class="section-title">Contact</h2>
+    <div class="links">
       <a href="mailto:varun.chandra214@gmail.com">varun.chandra214@gmail.com</a>
-      <a href="https://github.com/alpha9centauri" target="_blank" rel="noopener">github.com/alpha9centauri</a>
-      <a href="https://linkedin.com/in/varchandra" target="_blank" rel="noopener">linkedin.com/in/varchandra</a>
+      <a href="https://github.com/alpha9centauri" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/varchandra" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-  </section>
-
-</main>
-
-<footer class="foot">
-  <span>© <span id="year"></span> Varun Chandra</span>
-  <span>Set in Fraunces and Inter. No tracking.</span>
+    <p>© <span id="year"></span> Varun Chandra. Campus photos from Wikimedia Commons, CC BY‑SA 4.0.</p>
+  </div>
 </footer>
 
-<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
-  <button class="lb-close" data-lb="close" aria-label="Close">×</button>
-  <button class="lb-nav lb-prev" data-lb="prev" aria-label="Previous">‹</button>
+<dialog class="lightbox" id="lightbox">
   <figure>
     <img id="lb-img" src="" alt="">
     <figcaption id="lb-cap"></figcaption>
   </figure>
-  <button class="lb-nav lb-next" data-lb="next" aria-label="Next">›</button>
+  <button class="lb-btn lb-close" data-lb="close" aria-label="Close">Close</button>
+  <button class="lb-btn lb-prev" data-lb="prev" aria-label="Previous">Prev</button>
+  <button class="lb-btn lb-next" data-lb="next" aria-label="Next">Next</button>
 </dialog>
 
 <script src="app.js"></script>
